@@ -1,6 +1,288 @@
 [gd_scene format=3 uid="uid://jvpxqhpnjch0"]
 
 [ext_resource type="Script" uid="uid://dm18cisyw8dsb" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+[ext_resource type="Texture2D" uid="uid://cvcdr7hcoffnt" path="res://assets/bg.jpg" id="2_ekxnf"]
+[ext_resource type="FontFile" uid="uid://dpkn0ijjy7nxe" path="res://assets/fonts/Butter Squishy.otf" id="3_bqqt6"]
+[ext_resource type="FontFile" uid="uid://dfbovvtprs82w" path="res://assets/fonts/GildedWinter-gwKq1.otf" id="4_wu84c"]
+[ext_resource type="Texture2D" uid="uid://s781kdng3xqx" path="res://assets/Character01/Idle/Characters-Character01-Idle_00.png" id="5_qywvv"]
+[ext_resource type="Texture2D" uid="uid://d0cd55vin4c5c" path="res://assets/Character01/Idle/Characters-Character01-Idle_01.png" id="6_3wgol"]
+[ext_resource type="Texture2D" uid="uid://biwiwp77yson7" path="res://assets/Character01/Idle/Characters-Character01-Idle_02.png" id="7_1acrt"]
+[ext_resource type="Texture2D" uid="uid://b05v8moq545cd" path="res://assets/Character01/Idle/Characters-Character01-Idle_03.png" id="8_vr8o3"]
+[ext_resource type="Texture2D" uid="uid://wh1ylbr6bw1o" path="res://assets/Character01/Idle/Characters-Character01-Idle_04.png" id="9_1a85y"]
+[ext_resource type="Texture2D" uid="uid://cd1gnybkiy28a" path="res://assets/Character01/Idle/Characters-Character01-Idle_05.png" id="10_hl5e0"]
+[ext_resource type="Texture2D" uid="uid://ijf4jf6s6lw8" path="res://assets/Character01/Idle/Characters-Character01-Idle_06.png" id="11_engjn"]
+[ext_resource type="Texture2D" uid="uid://c8gb1nwhesm6v" path="res://assets/Character01/Idle/Characters-Character01-Idle_07.png" id="12_6h3lr"]
+[ext_resource type="Texture2D" uid="uid://cjtwfhxfrroe4" path="res://assets/Character01/Idle/Characters-Character01-Idle_08.png" id="13_dj67d"]
+[ext_resource type="Texture2D" uid="uid://dfs5edss0mdao" path="res://assets/Character01/Idle/Characters-Character01-Idle_09.png" id="14_6vcge"]
+[ext_resource type="Texture2D" uid="uid://0pacdb5gttf4" path="res://assets/Character01/Idle/Characters-Character01-Idle_10.png" id="15_ip0br"]
+[ext_resource type="Texture2D" uid="uid://dysahawstjfea" path="res://assets/Character01/Idle/Characters-Character01-Idle_11.png" id="16_xyero"]
+[ext_resource type="Texture2D" uid="uid://de45k8u6ebcgx" path="res://assets/Character01/Idle/Characters-Character01-Idle_12.png" id="17_tcusk"]
+[ext_resource type="Texture2D" uid="uid://cltpsq4mht2du" path="res://assets/Character01/Idle/Characters-Character01-Idle_13.png" id="18_4puye"]
+[ext_resource type="Texture2D" uid="uid://eet4tvyj627l" path="res://assets/Character01/Idle/Characters-Character01-Idle_14.png" id="19_q13xq"]
+[ext_resource type="Texture2D" uid="uid://bbpu205l7em22" path="res://assets/Character01/Idle/Characters-Character01-Idle_15.png" id="20_u43bj"]
+[ext_resource type="Texture2D" uid="uid://bvviu1iabr5xe" path="res://assets/Character01/Idle/Characters-Character01-Idle_16.png" id="21_jvjdd"]
+[ext_resource type="Texture2D" uid="uid://cyhrix8cusq5n" path="res://assets/Character01/Idle/Characters-Character01-Idle_17.png" id="22_yxnar"]
+[ext_resource type="Texture2D" uid="uid://bjs2br6hjuxl8" path="res://assets/Character01/Idle/Characters-Character01-Idle_18.png" id="23_eku7s"]
+[ext_resource type="Texture2D" uid="uid://dlfc1yuxl2in7" path="res://assets/Character01/Idle/Characters-Character01-Idle_19.png" id="24_c6nra"]
+[ext_resource type="Texture2D" uid="uid://dqfmn6xp5w6y6" path="res://assets/Character01/idle2/Characters-Character10-Idle_00.png" id="25_qw82i"]
+[ext_resource type="Texture2D" uid="uid://blg6ojs3vj5gu" path="res://assets/Character01/idle2/Characters-Character10-Idle_01.png" id="26_1468l"]
+[ext_resource type="Texture2D" uid="uid://cye6k0esneohp" path="res://assets/Character01/idle2/Characters-Character10-Idle_02.png" id="27_01xyg"]
+[ext_resource type="Texture2D" uid="uid://cm3xrluei1juq" path="res://assets/Character01/idle2/Characters-Character10-Idle_03.png" id="28_764ux"]
+[ext_resource type="Texture2D" uid="uid://c08yr2iv2lnm2" path="res://assets/Character01/idle2/Characters-Character10-Idle_04.png" id="29_wadof"]
+[ext_resource type="Texture2D" uid="uid://bda0v12b0f86s" path="res://assets/Character01/idle2/Characters-Character10-Idle_05.png" id="30_b4jiv"]
+[ext_resource type="Texture2D" uid="uid://b0lajwwucedex" path="res://assets/Character01/idle2/Characters-Character10-Idle_06.png" id="31_68b7m"]
+[ext_resource type="Texture2D" uid="uid://fid0qw4my7nf" path="res://assets/Character01/idle2/Characters-Character10-Idle_07.png" id="32_vanrq"]
+[ext_resource type="Texture2D" uid="uid://388v43314go5" path="res://assets/Character01/idle2/Characters-Character10-Idle_08.png" id="33_ybca7"]
+[ext_resource type="Texture2D" uid="uid://e6h1opfj714p" path="res://assets/Character01/idle2/Characters-Character10-Idle_09.png" id="34_k5xsf"]
+[ext_resource type="Texture2D" uid="uid://dhntolyjpanv2" path="res://assets/Character01/idle2/Characters-Character10-Idle_10.png" id="35_71lbq"]
+[ext_resource type="Texture2D" uid="uid://b0p4vs0pyir2y" path="res://assets/Character01/idle2/Characters-Character10-Idle_11.png" id="36_akqfu"]
+[ext_resource type="Texture2D" uid="uid://cbd4yc6chuk1a" path="res://assets/Character01/idle2/Characters-Character10-Idle_12.png" id="37_mb34c"]
+[ext_resource type="Texture2D" uid="uid://pi5yqo7uuci5" path="res://assets/Character01/idle2/Characters-Character10-Idle_13.png" id="38_sgh51"]
+[ext_resource type="Texture2D" uid="uid://qppj32xhcfdu" path="res://assets/Character01/idle2/Characters-Character10-Idle_14.png" id="39_hjv1c"]
+[ext_resource type="Texture2D" uid="uid://c0b77kd80wwuv" path="res://assets/Character01/idle2/Characters-Character10-Idle_15.png" id="40_41a2d"]
+[ext_resource type="Texture2D" uid="uid://b8bipbbif05e4" path="res://assets/Character01/idle2/Characters-Character10-Idle_16.png" id="41_f5cck"]
+[ext_resource type="Texture2D" uid="uid://dvtsq2kguja2r" path="res://assets/Character01/idle2/Characters-Character10-Idle_17.png" id="42_s4ogs"]
+[ext_resource type="Texture2D" uid="uid://dvk2irwjj8uu7" path="res://assets/Character01/idle2/Characters-Character10-Idle_18.png" id="43_ew011"]
+[ext_resource type="Texture2D" uid="uid://djwf6krp3q0ta" path="res://assets/Character01/idle2/Characters-Character10-Idle_19.png" id="44_tcyl8"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ekxnf"]
+font_size = 100
+font_color = Color(0.3784074, 0.19309795, 0.14321643, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8ln24"]
+bg_color = Color(0.581263, 0.631442, 0.3679251, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bqqt6"]
+bg_color = Color(0.68342197, 0.5933961, 0.32054165, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wu84c"]
+bg_color = Color(0.81171805, 0.5217725, 0.3190533, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wu84c"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_qywvv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3wgol")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_1acrt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_vr8o3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_1a85y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_hl5e0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_engjn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_6h3lr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_dj67d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_6vcge")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ip0br")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_xyero")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_tcusk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_4puye")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_q13xq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_u43bj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_jvjdd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_yxnar")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_eku7s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_c6nra")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3wgol"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("25_qw82i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_1468l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_01xyg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_764ux")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_wadof")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_b4jiv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_68b7m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_vanrq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_ybca7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_k5xsf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_71lbq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_akqfu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_mb34c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_sgh51")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_hjv1c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_41a2d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_f5cck")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_s4ogs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_ew011")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_tcyl8")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]
 
 [node name="main_menu" type="Node2D" unique_id=1467618116]
 script = ExtResource("1_l6cm7")
+
+[node name="Bg" type="Sprite2D" parent="." unique_id=1485750395]
+position = Vector2(575.00006, 338)
+scale = Vector2(1.578544, 2.0555556)
+texture = ExtResource("2_ekxnf")
+
+[node name="Panel" type="Panel" parent="." unique_id=1163695189]
+offset_left = -38.0
+offset_top = -19.0
+offset_right = 1173.0
+offset_bottom = 674.0
+
+[node name="Label" type="Label" parent="." unique_id=1489398799]
+offset_left = 248.0
+offset_top = 69.0
+offset_right = 887.0
+offset_bottom = 191.0
+theme_override_fonts/font = ExtResource("3_bqqt6")
+theme_override_font_sizes/font_size = 74
+text = "Capybara Run"
+label_settings = SubResource("LabelSettings_ekxnf")
+
+[node name="Button" type="Button" parent="." unique_id=1201705319]
+offset_left = 392.0
+offset_top = 267.0
+offset_right = 748.0
+offset_bottom = 360.0
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("4_wu84c")
+theme_override_font_sizes/font_size = 70
+theme_override_styles/normal = SubResource("StyleBoxFlat_8ln24")
+text = "Play "
+
+[node name="Button3" type="Button" parent="." unique_id=832119708]
+offset_left = 393.0
+offset_top = 377.0
+offset_right = 748.0
+offset_bottom = 458.0
+size_flags_horizontal = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_bqqt6")
+
+[node name="Button2" type="Button" parent="." unique_id=1841188455]
+offset_left = 393.0
+offset_top = 472.0
+offset_right = 743.0
+offset_bottom = 546.0
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("4_wu84c")
+theme_override_font_sizes/font_size = 75
+theme_override_styles/normal = SubResource("StyleBoxFlat_wu84c")
+text = "Quit"
+
+[node name="CheckButton" type="CheckButton" parent="." unique_id=1252298259]
+offset_left = 394.0
+offset_top = 373.0
+offset_right = 745.0
+offset_bottom = 463.0
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("4_wu84c")
+theme_override_font_sizes/font_size = 74
+button_pressed = true
+text = "MUSIC"
+alignment = 1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=239538309]
+position = Vector2(215, 336)
+sprite_frames = SubResource("SpriteFrames_wu84c")
+autoplay = "default"
+frame_progress = 0.30539286
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="." unique_id=1317969565]
+position = Vector2(944, 338)
+sprite_frames = SubResource("SpriteFrames_3wgol")
+autoplay = "default"
+frame_progress = 0.5117972
+flip_h = true
+
+[connection signal="pressed" from="CheckButton" to="." method="_on_check_button_pressed"]

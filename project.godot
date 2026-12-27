@@ -11,8 +11,17 @@ config_version=5
 [application]
 
 config/name="capybara"
+run/main_scene="uid://jvpxqhpnjch0"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
+
+[audio]
+
+buses/default_bus_layout="uid://gdqeihpswdgy"
+
+[autoload]
+
+BgMusic="*uid://dhjp8l00yqkkb"
 
 [display]
 
